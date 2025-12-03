@@ -1,4 +1,5 @@
-import { motion} from "framer-motion";
+// eslint-disable-next-line no-unused-vars
+import {  motion } from "framer-motion";
 
 import { styles } from "../styles"
 import { ComputersCanvas } from "./canvas"
@@ -14,7 +15,7 @@ const Hero = () => {
 
 
         <div>
-         <h1 className={`${styles.heroHeadText}text-white`}>Hi i'm <span className="text-[#915eff]">WillTech</span> </h1>
+         <h1 className={`${styles.heroHeadText} text-white`}>Hi i'm <span className="text-[#915eff]">WillTech</span> </h1>
          <p className={`${styles.heroSubText} mt-2 text-white-100`}>
            I am a Web developer frontend dev, i develop All kind Of Websites and web applications 
          </p>

@@ -46,7 +46,7 @@ const services = [
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "NODE JS Developer",
     icon: mobile,
   },
   {
@@ -55,6 +55,11 @@ const services = [
   },
   {
     title: "Content Creator",
+    icon: creator,
+  },
+
+  {
+    title: "Techpreneur",
     icon: creator,
   },
 ];

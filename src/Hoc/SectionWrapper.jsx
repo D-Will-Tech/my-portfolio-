@@ -21,7 +21,7 @@ const SectionWrapper = (Component, idName) => {
 
         <span className="hash-span" id={idName}>
           &nbsp;
-&    </span>
+       </span>
 
 
         <Component />

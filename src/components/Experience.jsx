@@ -8,7 +8,6 @@ import { styles } from "../styles"
 import { SectionWrapper } from "../Hoc"
 import { textVariant } from "../utils/motion"
 import { experiences } from "../constants"
-import { li } from "framer-motion/m"
 
 
 const ExperienceCard = ({ experience }) => {
@@ -42,7 +41,7 @@ const ExperienceCard = ({ experience }) => {
 
         <li 
       key={`experience-$point-${index}`}
-      className="text-white-100 text-[14px]"
+      className="text-white-100 text-[14px] pl-1 tracking-wider"
         >
       {point}
         </li>

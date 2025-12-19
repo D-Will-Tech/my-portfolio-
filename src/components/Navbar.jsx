@@ -29,6 +29,7 @@ const Navbar = () => {
         <img src={logo} alt="logo" className="w-9 h-9 object-contain" />
         <p className="text-white text-[18px] font-bold cursor-pointer flex">Dev &nbsp;<span className="text-blue-700 sm:block hidden"> | WillTech </span> </p>
        </Link>
+       
        <ul className="list-none hidden sm:flex flex-row gap-10">
          {navLinks.map((link) => (
           <li key={link.id}

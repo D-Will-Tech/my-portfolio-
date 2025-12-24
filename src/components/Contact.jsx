@@ -2,13 +2,18 @@
 /* eslint-disable */
 
 import React, {useState, useRef} from 'react'
-import { motion } from 'framer-motion';
+import { motion, transformValue } from 'framer-motion';
 import { styles } from '../styles';
 import { slideIn } from '../utils/motion';
 import SectionWrapper from '../Hoc/SectionWrapper';
 import emailjs from '@emailjs/browser';
 import {EarthCanvas} from './canvas';
+import { error } from 'three';
 
+
+// uYoJ0Hpt5-LIUroQR
+// template_jghbucw
+// service_zf71ypd
 
 const Contact = () => {
    
@@ -21,9 +26,53 @@ const Contact = () => {
 
   const [loading, setLoading] = useState(false);
    
-  const handleChange = () => {}
+  const handleChange = (e) => {
+    const {name, value} = e.target
 
-  const handleSubmit = () => {}
+    setForm({ ...form, [name]: value})
+  }
+
+  const handleSubmit = (e) => {
+     e.preventDefault()
+      setLoading(true)
+
+      emailjs.send(
+
+        "service_zf71ypd",
+        "template_jghbucw",
+
+        {
+          from_name: form.name,
+          to_name: "willTech",
+          from_email: form.email,
+          to_email: "wilfreddarlington8@gmail.com",
+          message: form.message
+        },
+        "uYoJ0Hpt5-LIUroQR"
+
+      )
+
+      .then(() => {
+        setLoading(false);
+        alert("thank you, i will get back to you as soon as possible");
+        
+
+      setForm({
+        name: "",
+        email: "",
+        message: "",
+      })
+
+      }, (error) => {
+        setLoading(false)
+
+        console.log(error);
+
+        alert('something went wrong')
+      })
+
+     
+  }
 
   return(
    <div className='xl:mt-12 xl:flex-row  flex-col-reverse flex gap-10 overflow-hidden'>

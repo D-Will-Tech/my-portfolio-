@@ -26,7 +26,7 @@ const Navbar = () => {
        }}
        >
 
-        <img src={logo} alt="logo" className="w-9 h-9 object-contain" />
+        <img src={logo} alt="logo" className="w-[60px] h-[60px] object-contain" />
         <p className="text-white text-[18px] font-bold cursor-pointer flex">Dev &nbsp;<span className="text-blue-700 sm:block hidden"> | WillTech </span> </p>
        </Link>
        

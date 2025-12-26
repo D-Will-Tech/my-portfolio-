@@ -26,9 +26,10 @@ import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
 import tripguide from "./tripguide.png";
+import web3 from "./web3.png";
+import school from "./school.png";
+import dispatch from "./dispatch.png"
 
 export {
   logo,
@@ -56,7 +57,8 @@ export {
   shopify,
   starbucks,
   tesla,
-  carrent,
-  jobit,
   tripguide,
+  web3,
+  school,
+  dispatch
 };

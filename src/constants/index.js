@@ -23,7 +23,8 @@ import {
   //jobit,
   web3,
   school,
-  tripguide,
+  dispatch,
+  // tripguide,
   threejs,
 } from "../assets";
 
@@ -127,12 +128,13 @@ const experiences = [
     company_name: "Starbucks",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: "Febuary 2024 - august 2025",
     points: [
       "Developing and maintaining web applications using React.js and other related technologies.",
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
       "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "These projects are personal learning exercises inspired by Starbucks and are not official collaborations."
+
     ],
   },
   {
@@ -146,6 +148,7 @@ const experiences = [
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
       "Implementing responsive design and ensuring cross-browser compatibility.",
       "Participating in code reviews and providing constructive feedback to other developers.",
+      "These projects are personal learning exercises inspired by Tesla and are not official collaborations.",
     ],
   },
   {
@@ -159,6 +162,8 @@ const experiences = [
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
       "Implementing responsive design and ensuring cross-browser compatibility.",
       "Participating in code reviews and providing constructive feedback to other developers.",
+      "These projects are personal learning exercises inspired by Shopify and are not official collaborations."
+      
     ],
   },
   {
@@ -172,6 +177,7 @@ const experiences = [
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
       "Implementing responsive design and ensuring cross-browser compatibility.",
       "Participating in code reviews and providing constructive feedback to other developers.",
+      "These projects are personal learning exercises inspired by Meta and are not official collaborations."
     ],
   },
 ];
@@ -207,16 +213,13 @@ const projects = [
   {
     name: "school",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Informational website for a school built with React that showcases school details, programs, events, admissions information, and includes a contact form to reach school management.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
+      
       {
         name: "tailwind",
         color: "pink-text-gradient",
@@ -228,7 +231,7 @@ const projects = [
   {
     name: "web 3",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Web3 airdrop dApp built with colleagues that enables eligible users to connect wallets and claim token distributions. Includes wallet integration, eligibility checks, and on-chain transaction handling for secure token drops.",
     tags: [
       {
         name: "react",
@@ -247,16 +250,16 @@ const projects = [
     source_code_link: "https://github.com/",
   },
   {
-    name: "Trip Guide",
+    name: "dis patch",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Real-time delivery platform where users search for and connect with active dispatchers. Features live availability, location-based matching, real-time status updates, and instant request workflows to coordinate pickups and deliveries.",
     tags: [
       {
-        name: "nextjs",
+        name: "NodeJs",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "react",
         color: "green-text-gradient",
       },
       {
@@ -264,7 +267,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
+    image: dispatch,
     source_code_link: "https://github.com/",
   },
 ];

@@ -1,3 +1,4 @@
+import { title } from "framer-motion/client";
 import {
   mobile,
   backend,
@@ -66,6 +67,44 @@ const services = [
     icon: creator,
   },
 ];
+
+const Ability = [
+  {
+    title: 'collaboration',
+  },
+
+  {
+    title: 'Problem-solving',
+  },
+
+  {
+    title: 'Adaptability',
+  },
+
+  {
+    title: 'Leadership',
+  },
+
+  {
+    title: 'Creativity',
+  },
+
+  { 
+    title: 'Teamwork', 
+
+  },
+   
+  {
+    title: 'AI coding tools',
+  },
+
+  {
+    title: 'Dedication',
+
+  }
+  
+
+]
 
 const technologies = [
   {
@@ -272,4 +311,4 @@ const projects = [
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { services, technologies, experiences, testimonials, projects, Ability };
